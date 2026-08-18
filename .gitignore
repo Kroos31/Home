@@ -1,6 +1,6 @@
 node_modules/
 dist/
-build/
-.DS_Store
+.vite/
 .env
+.DS_Store
 *.log
